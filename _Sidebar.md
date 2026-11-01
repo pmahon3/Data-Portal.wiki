@@ -1,15 +1,22 @@
-**Everyone**
+**Getting started**
 
 - [Getting started](Getting-Started): signing in, and what you see
+
+**Researchers**
+
 - [Finding and downloading files](Downloading)
 - [Uploading files and folders](Uploading)
 - [Deleting files](Deleting)
-- [Notifications](Notifications): being told when an upload is stored
+- [Notifications](Notifications)
 
 **Administrators and project managers**
 
-- [Giving people access](Policies): what a policy does, and how to write one
+- [Giving people access](Policies)
 - [Storage, projects and users](Administering)
 
-Developers: the code and its documentation are in the
-[repository](https://github.com/pmahon3/Data-Portal) (`README.md` and `docs/`).
+**Reference**
+
+- [How access works](How-Access-Works): what each policy allows, exactly
+
+Need access, or something isn't working? Ask your administrator or project manager. Developers: the
+code and its documentation are in the [repository](https://github.com/pmahon3/Data-Portal).

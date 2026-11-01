@@ -26,7 +26,7 @@ been given that kind of access there.
 **My Policies** lists each permission you hold: the instance, the path, and the action. A path
 ending in `/*` covers that folder and everything in it, including files added later; any other
 path is one file. You can't change your own access here: ask your administrator or project
-manager.
+manager. What each permission allows: [How access works](How-Access-Works).
 
 ![The My Policies tab: read on study/*, write on study/sub-03/*](https://github.com/pmahon3/Data-Portal/raw/development/docs/images/researcher-my-policies.png)
 
@@ -38,3 +38,12 @@ researcher's **My Assets**.
 ![The admin panel: User, Project, Policy, Asset and Connection Management](https://github.com/pmahon3/Data-Portal/raw/development/docs/images/admin-home.png)
 
 The bell at the top shows [notifications](Notifications).
+
+## Related
+
+- [Finding and downloading files](Downloading)
+- [Uploading files and folders](Uploading)
+
+---
+
+_Not yet reviewed. Source: [docs/user-guide/getting-started.md](https://github.com/pmahon3/Data-Portal/blob/development/docs/user-guide/getting-started.md)._

@@ -14,3 +14,11 @@ notifications are new; open it to see them, newest first.
 
 If the portal has email set up, you're also sent an email. It never names your files, since file
 names can identify participants; it says how many were stored and links to the portal.
+
+## Related
+
+- [Uploading files and folders](Uploading)
+
+---
+
+_Not yet reviewed. Source: [docs/user-guide/notifications.md](https://github.com/pmahon3/Data-Portal/blob/development/docs/user-guide/notifications.md)._
