@@ -157,12 +157,12 @@ shows.
 <!-- planned: AC-7, AC-8, STD-1 -->
 
 These are planned but not decided, so no policy expresses them yet:
-- access that expires with the agreement that grants it ([AC-8](Requirements-Access-Control#ac-8));
-- blocking new access to a withdrawn participant's data ([AC-7](Requirements-Access-Control#ac-7));
-- what quarantine holds back when data fails its standard's checks ([STD-1](Requirements-Data-Standards#std-1)).
+- access that expires with the agreement that grants it ([AC-8](https://github.com/pmahon3/Data-Portal/blob/development/docs/requirements/access-control.md#ac-8));
+- blocking new access to a withdrawn participant's data ([AC-7](https://github.com/pmahon3/Data-Portal/blob/development/docs/requirements/access-control.md#ac-7));
+- what quarantine holds back when data fails its standard's checks ([STD-1](https://github.com/pmahon3/Data-Portal/blob/development/docs/requirements/data-standards.md#std-1)).
 
 ## Where this comes from
 
-Each statement here is a requirement in [access control](Requirements-Access-Control)
-([AC-1](Requirements-Access-Control#ac-1) to [AC-5](Requirements-Access-Control#ac-5)), checked by `backend/tests/test_access_control.py` against the running portal.
+Each statement here is a requirement in [access control](https://github.com/pmahon3/Data-Portal/blob/development/docs/requirements/access-control.md)
+([AC-1](https://github.com/pmahon3/Data-Portal/blob/development/docs/requirements/access-control.md#ac-1) to [AC-5](https://github.com/pmahon3/Data-Portal/blob/development/docs/requirements/access-control.md#ac-5)), checked by `backend/tests/test_access_control.py` against the running portal.
 How the portal decides is in `backend/core/services/policies/rules.py`.
