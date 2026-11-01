@@ -1,20 +1,20 @@
-**Getting started**
+## Getting started
 
 - [Getting started](Getting-Started): signing in, and what you see
 
-**Researchers**
+## Researchers
 
 - [Finding and downloading files](Downloading)
 - [Uploading files and folders](Uploading)
 - [Deleting files](Deleting)
 - [Notifications](Notifications)
 
-**Administrators and project managers**
+## Administrators and project managers
 
 - [Giving people access](Policies)
 - [Storage, projects and users](Administering)
 
-**Reference**
+## Reference
 
 - [How access works](How-Access-Works): what each policy allows, exactly
 
