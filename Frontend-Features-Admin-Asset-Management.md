@@ -13,6 +13,8 @@ interfaces.
 | Glob, regular-expression, and selected-item filters | [Searching](Frontend-Features-Admin-Asset-Management-Searching) |
 | Backend authorization, metadata, storage, and bundling | [Backend](Frontend-Features-Admin-Asset-Management-Backend) |
 
+![An instance's card in asset management: the Download tab with the "study" bucket open](https://github.com/pmahon3/Data-Portal/raw/development/docs/images/asset-download.png)
+
 ## Page flow
 
 1. Load the storage instances available to the signed-in user.
