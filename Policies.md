@@ -78,4 +78,4 @@ new; a download link handed out before lasts up to 15 minutes.
 
 ---
 
-_Last reviewed 2026-10-31. Source: [docs/user-guide/policies.md](https://github.com/pmahon3/Data-Portal/blob/development/docs/user-guide/policies.md)._
+_Changed since its last review on 2026-10-31. Source: [docs/user-guide/policies.md](https://github.com/pmahon3/Data-Portal/blob/development/docs/user-guide/policies.md)._
