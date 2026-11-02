@@ -12,6 +12,7 @@
 ## Administrators and project managers
 
 - [Giving people access](Policies)
+- [Checking someone's access](Checking-Access)
 - [Storage, projects and users](Administering)
 
 ## Reference

@@ -18,6 +18,7 @@ The data stays on that storage; the portal controls who may use it. Start with
 ## Administrators and project managers
 
 - [Giving people access](Policies)
+- [Checking someone's access](Checking-Access)
 - [Storage, projects and users](Administering)
 
 ## Reference
